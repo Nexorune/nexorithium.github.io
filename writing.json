@@ -1,5 +1,23 @@
 [
   {
+    "id": "qUUs2hkvct4cpqbRv39M7g",
+    "status": "published",
+    "title": "REA 火了，软件还值钱吗？",
+    "summary": "围绕 REA 辅助软件分析与功能重建的案例，讨论 AI 逆向工程的能力边界、结果验收，以及成熟软件的可靠性与交付价值。",
+    "category": "迭元 · 公众号文章",
+    "date": "2026-10-16",
+    "url": "https://mp.weixin.qq.com/s/qUUs2hkvct4cpqbRv39M7g"
+  },
+  {
+    "id": "j-DdoKeWn0KFfUp8d1XlEQ",
+    "status": "published",
+    "title": "四款 Personal Agent ，到底有什么不同",
+    "summary": "比较 Cue、Muse、Grok Bot、Dots 在分工、记忆、应用连接和持续跟进上的异同，讨论如何按实际需求、权限与试用结果选择个人助手。",
+    "category": "迭元 · 公众号文章",
+    "date": "2026-10-11",
+    "url": "https://mp.weixin.qq.com/s/j-DdoKeWn0KFfUp8d1XlEQ"
+  },
+  {
     "id": "hOje-lEF6L8kst0RHTU_og",
     "status": "published",
     "title": "让AI接长活，Gemini 4能做到哪一步",
@@ -43,32 +61,5 @@
     "category": "迭元 · 公众号文章",
     "date": "2026-09-03",
     "url": "https://mp.weixin.qq.com/s/vSYh5y6Q1Q5NXeNHpIBiDA"
-  },
-  {
-    "id": "9c19pb6d5qvYrvLsVaKh0g",
-    "status": "published",
-    "title": "AI 要从屏幕里走出来了，英伟达把下一场战争押在机器人身上",
-    "summary": "从机器人、汽车到工厂，探讨英伟达的 Physical AI 布局，以及落地过程中的数据、安全与成本问题。",
-    "category": "迭元 · 公众号文章",
-    "date": "2026-08-31",
-    "url": "https://mp.weixin.qq.com/s/9c19pb6d5qvYrvLsVaKh0g"
-  },
-  {
-    "id": "8d-6UIIc2DB5rIKkJ_AP-w",
-    "status": "published",
-    "title": "OpenAI 要和 Cursor 分手了，AI 编程工具开始补上最贵的一课",
-    "summary": "围绕 OpenAI 与 Cursor 的合作变化，讨论模型供应依赖、多模型架构与开发者工作流的连续性。",
-    "category": "迭元 · 公众号文章",
-    "date": "2026-08-30",
-    "url": "https://mp.weixin.qq.com/s/8d-6UIIc2DB5rIKkJ_AP-w"
-  },
-  {
-    "id": "7Iv1xOy2tLXDPlUE-awRTQ",
-    "status": "published",
-    "title": "AI Agent 越过沙盒，OpenAI 为什么按下训练暂停键",
-    "summary": "梳理文章所述的 Agent 越界事件，讨论权限隔离、行为监控和安全停止机制为何需要一起发挥作用。",
-    "category": "迭元 · 公众号文章",
-    "date": "2026-08-30",
-    "url": "https://mp.weixin.qq.com/s/7Iv1xOy2tLXDPlUE-awRTQ"
   }
 ]

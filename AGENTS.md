@@ -19,11 +19,12 @@
 - Project cards are static HTML and must remain available without JavaScript. No runtime GitHub API request is needed.
 - The stylesheet URL uses a release query (`?v=20261004-projects`) because GitHub Pages responses can remain cached for 10 minutes. Update the release query when changing CSS so existing visitors receive the new layout.
 
-## WeChat article collection (verified 2026-10-07)
+## WeChat article collection (verified 2026-10-16)
 
 - The user's public WeChat account is 「迭元」.
 - For updates, use the authenticated WeChat Official Accounts backend: 内容管理 → 发表记录. The 原创 page omits published posts not marked original and is not the full article list.
-- The backend had 8 published articles on 2026-10-07; all 8 are now collected in writing.json and the static HTML fallback. The latest is 「让AI接长活，Gemini 4能做到哪一步」, published on 2026-10-02.
-- Titles, publication dates and public links for the three new articles were checked against the published list and their original pages. Summaries describe the article's discussion and do not certify every reported claim.
-- Preserve existing entries; add newly published articles in descending date order. Do not include drafts or store backend session tokens in project files.
+- The backend has 12 publication records on 2026-10-16, including two marked 无法查看 on 2026-10-10. Exclude unavailable records and temporary preview links.
+- The user requested only the latest 7 publicly readable published articles, sorted by actual publication time descending. The current selection spans 2026-10-16 through 2026-09-03. The latest is 「REA 火了，软件还值钱吗？」, followed by 「四款 Personal Agent ，到底有什么不同」 (2026-10-11).
+- Titles, publication dates and public links for all 7 selected articles were checked against the published list and their original pages on 2026-10-16. Summaries describe the article's discussion and do not certify every reported claim.
+- Add newly published, publicly readable articles in descending publication time order and trim the list to 7 entries. The 2026-10-16 request supersedes the previous preserve-all policy. Do not include drafts or store backend session tokens in project files.
 - Keep index.html's static writing list synchronized with writing.json and increment the script/data URL versions after changes so cached data cannot replace the new list.
