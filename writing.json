@@ -1,5 +1,50 @@
 [
   {
+    "id": "VNVyZ_uJGIFrZEv7lVJh6A",
+    "status": "published",
+    "title": "AI 正在改变我们使用电脑的方式",
+    "summary": "从用自然语言修改 Illustrator 里的时钟图案说起，看看 AI 如何跟上临时改动的要求，以及哪些操作仍适合交给鼠标和键盘。",
+    "category": "迭元 · 公众号文章",
+    "date": "2026-12-19",
+    "url": "https://mp.weixin.qq.com/s/VNVyZ_uJGIFrZEv7lVJh6A"
+  },
+  {
+    "id": "saLm3ndWFtwJtVgTP3BoBw",
+    "status": "published",
+    "title": "当 AI 拿到工牌，谁来为它负责",
+    "summary": "当 AI 同事能参加会议、处理审批、修改业务记录，谁来划定权限？出了错，团队又能怎样还原它做决定的过程？",
+    "category": "迭元 · 公众号文章",
+    "date": "2026-12-05",
+    "url": "https://mp.weixin.qq.com/s/saLm3ndWFtwJtVgTP3BoBw"
+  },
+  {
+    "id": "WGdGRyH4d1SdYh2VAdsGyA",
+    "status": "published",
+    "title": "能“玩”的视频：世界模型到底是什么东西",
+    "summary": "从能用方向键探索的生成场景出发，介绍世界模型如何预测下一步变化，以及它在模拟真实物理规律时还会犯哪些错。",
+    "category": "迭元 · 公众号文章",
+    "date": "2026-11-23",
+    "url": "https://mp.weixin.qq.com/s/WGdGRyH4d1SdYh2VAdsGyA"
+  },
+  {
+    "id": "UFsoCi-pNZH0qGTYhbQZHA",
+    "status": "published",
+    "title": "估值一万亿美元的 AI 公司，到底靠什么赚钱",
+    "summary": "拆解 Anthropic 的按量收费和订阅收入，看看哪些客户在付费，为什么收入快速增长的同时，账面亏损依然很大。",
+    "category": "迭元 · 公众号文章",
+    "date": "2026-11-18",
+    "url": "https://mp.weixin.qq.com/s/UFsoCi-pNZH0qGTYhbQZHA"
+  },
+  {
+    "id": "jKZmxXzcPj9rWXCpqsAf_A",
+    "status": "published",
+    "title": "Kimi K3.1 Pro 上线，入场旗舰横评",
+    "summary": "从 Kimi K3.1 Pro 的使用入口讲起，比较几款旗舰模型的测试条件，讨论如何用日常任务和返工次数判断哪款更顺手。",
+    "category": "迭元 · 公众号文章",
+    "date": "2026-10-26",
+    "url": "https://mp.weixin.qq.com/s/jKZmxXzcPj9rWXCpqsAf_A"
+  },
+  {
     "id": "qUUs2hkvct4cpqbRv39M7g",
     "status": "published",
     "title": "REA 火了，软件还值钱吗？",
@@ -16,50 +61,5 @@
     "category": "迭元 · 公众号文章",
     "date": "2026-10-11",
     "url": "https://mp.weixin.qq.com/s/j-DdoKeWn0KFfUp8d1XlEQ"
-  },
-  {
-    "id": "hOje-lEF6L8kst0RHTU_og",
-    "status": "published",
-    "title": "让AI接长活，Gemini 4能做到哪一步",
-    "summary": "以 Gemini 4 的代码与跨应用任务为线索，讨论长任务交付中的独立验收、权限管理、复核成本与停止条件。",
-    "category": "迭元 · 公众号文章",
-    "date": "2026-10-02",
-    "url": "https://mp.weixin.qq.com/s/hOje-lEF6L8kst0RHTU_og"
-  },
-  {
-    "id": "zjf23UGjNmmXe-wgQ7uUqw",
-    "status": "published",
-    "title": "OpenAI 又踩刹车了，这次是 DNS",
-    "summary": "围绕文中梳理的 DNS 外联事件，讨论训练环境的网络隔离、告警与自动停止机制，以及研究侧暂停与普通用户体验的区别。",
-    "category": "迭元 · 公众号文章",
-    "date": "2026-09-28",
-    "url": "https://mp.weixin.qq.com/s/zjf23UGjNmmXe-wgQ7uUqw"
-  },
-  {
-    "id": "cAYRw8M3vlPGMyAap3toTQ",
-    "status": "published",
-    "title": "Jev刚火，Laya就开源了，AI为什么盯上了选择题",
-    "summary": "从客服分类与程序决策出发，对比 Jev 与 Laya 的使用方式，讨论测试条件、中文样本、概率校准与人工复核。",
-    "category": "迭元 · 公众号文章",
-    "date": "2026-09-22",
-    "url": "https://mp.weixin.qq.com/s/cAYRw8M3vlPGMyAap3toTQ"
-  },
-  {
-    "id": "Bh6ElPA9vYIsEECg3onYxQ",
-    "status": "published",
-    "title": "微信处置2633条违规短视频，AI创作该靠什么留住人",
-    "summary": "从 AI 魔改短视频谈起，讨论创作者如何靠故事留住观众，以及平台如何讲清治理边界。",
-    "category": "迭元 · 公众号文章",
-    "date": "2026-09-06",
-    "url": "https://mp.weixin.qq.com/s/Bh6ElPA9vYIsEECg3onYxQ"
-  },
-  {
-    "id": "vSYh5y6Q1Q5NXeNHpIBiDA",
-    "status": "published",
-    "title": "提示词越写越长，我离问题却越来越远",
-    "summary": "会写提示词不等于会解决问题。当执行变得便宜，判断、拆解、验证和对结果负责更值得重视。",
-    "category": "迭元 · 公众号文章",
-    "date": "2026-09-03",
-    "url": "https://mp.weixin.qq.com/s/vSYh5y6Q1Q5NXeNHpIBiDA"
   }
 ]

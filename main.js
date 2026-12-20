@@ -1,7 +1,7 @@
 'use strict';
 document.getElementById('year').textContent = new Date().getFullYear();
 // Keep the initial HTML as a useful fallback when scripts or the data request fail.
-fetch('writing.json?v=20261016-writing').then(response => {
+fetch('writing.json?v=20261220-writing').then(response => {
   if (!response.ok) throw new Error('Writing data unavailable');
   return response.json();
 }).then(articles => {
@@ -43,6 +43,6 @@ fetch('writing.json?v=20261016-writing').then(response => {
   }
   list.replaceChildren(fragment);
   const note = document.querySelector('.writing-note');
-  if (publishedCount === articles.length) note.textContent = '来自微信公众号的文字与思考。';
+  if (publishedCount === articles.length) note.textContent = '来自微信公众号「迭元」的文字与思考。';
   else if (publishedCount > 0) note.textContent = '文章持续整理中 · 标记为待添加的条目是展示占位。';
 }).catch(() => { /* Static content remains available. */ });
